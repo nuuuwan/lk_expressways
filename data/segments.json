@@ -1,0 +1,135 @@
+[
+  {
+    "expressway": "E01 Southern Expressway",
+    "from": "Kottawa",
+    "to": "Pinnaduwa",
+    "completion": "2011-11-27",
+    "status": "completed"
+  },
+  {
+    "expressway": "E01 Southern Expressway",
+    "from": "Pinnaduwa",
+    "to": "Godagama",
+    "completion": "2014-03-15",
+    "status": "completed"
+  },
+  {
+    "expressway": "E01 Southern Expressway",
+    "from": "Matara",
+    "to": "Barawakumbuka",
+    "completion": "2023-02-23",
+    "status": "completed"
+  },
+  {
+    "expressway": "E01 Southern Expressway",
+    "from": "Barawakumbuka",
+    "to": "Mattala",
+    "completion": "2019-11-07",
+    "status": "completed"
+  },
+  {
+    "expressway": "E02 Outer Circular Expressway",
+    "from": "Kottawa",
+    "to": "Kaduwela",
+    "completion": "2014-03-08",
+    "status": "completed"
+  },
+  {
+    "expressway": "E02 Outer Circular Expressway",
+    "from": "Kaduwela",
+    "to": "Kadawatha",
+    "completion": "2015-09-17",
+    "status": "completed"
+  },
+  {
+    "expressway": "E02 Outer Circular Expressway",
+    "from": "Kadawatha",
+    "to": "Kerawalapitiya",
+    "completion": "2019-11-07",
+    "status": "completed"
+  },
+  {
+    "expressway": "E03 Colombo–Katunayake Expressway",
+    "from": "Peliyagoda",
+    "to": "Katunayake",
+    "completion": "2013-10-27",
+    "status": "completed"
+  },
+  {
+    "expressway": "E03 proposed extension to Chilaw",
+    "from": "Katunayake",
+    "to": "Chilaw",
+    "completion": null,
+    "status": "feasibility_study"
+  },
+  {
+    "expressway": "E04 Central Expressway",
+    "from": "Mirigama",
+    "to": "Kurunegala",
+    "completion": "2022-01-15",
+    "status": "completed"
+  },
+  {
+    "expressway": "E04 Central Expressway",
+    "from": "Kadawatha",
+    "to": "Mirigama",
+    "completion": "mid-2028",
+    "status": "under_construction"
+  },
+  {
+    "expressway": "E04 Central Expressway Pothuhera–Galagedara link",
+    "from": "Pothuhera",
+    "to": "Rambukkana",
+    "completion": "mid-2027",
+    "status": "under_construction"
+  },
+  {
+    "expressway": "E04 Central Expressway Pothuhera–Galagedara link",
+    "from": "Rambukkana",
+    "to": "Galagedara",
+    "completion": "2029-05",
+    "status": "under_construction"
+  },
+  {
+    "expressway": "E04 Central Expressway",
+    "from": "Kurunegala",
+    "to": "Galewela",
+    "completion": "2030-05",
+    "status": "construction_commencement_announced"
+  },
+  {
+    "expressway": "E04 Central Expressway",
+    "from": "Galewela",
+    "to": "Dambulla",
+    "completion": null,
+    "status": "planned"
+  },
+  {
+    "expressway": "E06 Andarawewa–Hambantota Expressway",
+    "from": "Andarawewa",
+    "to": "Hambantota",
+    "completion": "2019-11-07",
+    "status": "completed"
+  },
+  {
+    "expressway": "Ruwanpura Expressway",
+    "from": "Kahathuduwa",
+    "to": "Ingiriya",
+    "completion": "2030-05",
+    "status": "construction_commencement_announced"
+  },
+  {
+    "expressway": "Ruwanpura Expressway, proposed continuation",
+    "from": "Ingiriya",
+    "to": "Ratnapura",
+    "completion": null,
+    "status": "alignment_unconfirmed"
+  },
+  {
+    "expressway": "Anuradhapura expressway network study",
+    "from": null,
+    "to": "Anuradhapura",
+    "completion": null,
+    "status": "feasibility_study"
+  }
+]

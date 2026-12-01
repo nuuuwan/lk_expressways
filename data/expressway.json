@@ -1,0 +1,62 @@
+[
+  {
+    "name": "E01 Southern Expressway",
+    "locations": [
+      "Kottawa",
+      "Pinnaduwa",
+      "Godagama",
+      "Matara",
+      "Beliatta",
+      "Barawakumbuka",
+      "Andarawewa",
+      "Mattala"
+    ]
+  },
+  {
+    "name": "E02 Outer Circular Expressway",
+    "locations": [
+      "Kerawalapitiya",
+      "Kadawatha",
+      "Kaduwela",
+      "Athurugiriya",
+      "Kottawa"
+    ]
+  },
+  {
+    "name": "E03 Colombo–Katunayake Expressway",
+    "locations": ["Colombo", "Peliyagoda", "Katunayake"]
+  },
+  {
+    "name": "E03 proposed extension to Chilaw",
+    "locations": ["Katunayake", "Chilaw"]
+  },
+  {
+    "name": "E04 Central Expressway main corridor",
+    "locations": [
+      "Kadawatha",
+      "Gampaha",
+      "Veyangoda",
+      "Mirigama",
+      "Pothuhera",
+      "Kurunegala",
+      "Galewela",
+      "Dambulla"
+    ]
+  },
+  {
+    "name": "E04 Central Expressway Pothuhera–Galagedara link",
+    "locations": ["Pothuhera", "Rambukkana", "Galagedara"]
+  },
+  {
+    "name": "E06 Andarawewa–Hambantota Expressway",
+    "locations": ["Andarawewa", "Hambantota"]
+  },
+  {
+    "name": "Ruwanpura Expressway, proposed corridor",
+    "locations": ["Kahathuduwa", "Ingiriya", "Ratnapura"]
+  },
+  {
+    "name": "Anuradhapura expressway network study",
+    "locations": ["Anuradhapura"]
+  }
+]

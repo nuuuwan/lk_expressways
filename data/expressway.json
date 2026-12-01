@@ -3,6 +3,7 @@
     "name": "E01 Southern Expressway",
     "locations": [
       "Kottawa",
+      "Kahathuduwa",
       "Pinnaduwa",
       "Godagama",
       "Matara",
@@ -24,7 +25,13 @@
   },
   {
     "name": "E03 Colombo–Katunayake Expressway",
-    "locations": ["Colombo", "Peliyagoda", "Katunayake"]
+    "locations": [
+      "New Kelani Bridge",
+      "Peliyagoda",
+      "Kerawalapitiya",
+      "Ja-Ela",
+      "Katunayake"
+    ]
   },
   {
     "name": "E03 proposed extension to Chilaw",
@@ -56,7 +63,7 @@
     "locations": ["Kahathuduwa", "Ingiriya", "Ratnapura"]
   },
   {
-    "name": "Anuradhapura expressway network study",
-    "locations": ["Anuradhapura"]
+    "name": "Port Access Elevated Highway",
+    "locations": ["New Kelani Bridge", "Colombo Port"]
   }
 ]

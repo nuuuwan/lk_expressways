@@ -15,6 +15,13 @@
   },
   {
     "expressway": "E01 Southern Expressway",
+    "from": "Godagama",
+    "to": "Matara",
+    "completion": "2020-02-23",
+    "status": "completed"
+  },
+  {
+    "expressway": "E01 Southern Expressway",
     "from": "Matara",
     "to": "Barawakumbuka",
     "completion": "2023-02-23",
@@ -46,6 +53,13 @@
     "from": "Kadawatha",
     "to": "Kerawalapitiya",
     "completion": "2019-11-07",
+    "status": "completed"
+  },
+  {
+    "expressway": "E03 Colombo–Katunayake Expressway",
+    "from": "New Kelani Bridge",
+    "to": "Peliyagoda",
+    "completion": "2013-10-27",
     "status": "completed"
   },
   {
@@ -123,13 +137,13 @@
     "from": "Ingiriya",
     "to": "Ratnapura",
     "completion": null,
-    "status": "alignment_unconfirmed"
+    "status": "planned"
   },
   {
-    "expressway": "Anuradhapura expressway network study",
-    "from": null,
-    "to": "Anuradhapura",
-    "completion": null,
-    "status": "feasibility_study"
+    "expressway": "Port Access Elevated Highway",
+    "from": "New Kelani Bridge",
+    "to": "Colombo Port",
+    "completion": "2026-12-01",
+    "status": "completed"
   }
 ]
